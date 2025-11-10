@@ -1,0 +1,129 @@
+/* Make the entire screen a flexbox container */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+  margin: 0;
+  height: 100vh;                 /* Full screen height */
+  display: flex;                 /* Enables centering */
+  align-items: center;           /* Vertical center */
+  justify-content: center;       /* Horizontal center */
+}
+
+/* Center box styling */
+.container {
+  width: 90%;
+  max-width: 700px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+h1 {
+  color: brown;
+  font-size: 25px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: brown;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: grey;
+}
+
+/* Hide inactive form steps */
+.form-step {
+  display: none;
+  animation: fade 0.4s ease;
+  text-align: left;
+}
+
+.form-step.active {
+  display: block;
+}
+
+/* Fix button group spacing */
+.btn-group {
+  display: flex;
+  justify-content: center;  /* Align buttons to the right */
+  gap: 100px;                  /* Small space between Back and Next */
+  margin-top: 10px;
+}
+
+/* Optional: make buttons uniform in size */
+.btn-group button {
+  flex: 0 0 auto;
+}
+
+/* 
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+} */
+/* 
+.form-step {
+  display: none;
+  animation: fade 0.5s;
+}
+
+.form-step.active {
+  display: block;
+} */
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#results {
+  margin-top: 25px;
+  padding: 15px;
+  border-top: 1px solid #ccc;
+}
+
+#feedback {
+  font-size: 16px;
+  font-weight: bold;
+  color: #222;
+}
+
+footer {
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+  margin-top: 30px;
+}
